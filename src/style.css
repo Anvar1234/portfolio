@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@source "./";
+html {
+  scroll-behavior: smooth;
+}
+button {
+  cursor: pointer;
+}
+@layer components {
+  .accent {
+    @apply text-transparent bg-clip-text bg-linear-to-r from-blue-400 to-cyan-400;
+  }
+  .primary {
+    @apply px-8 py-4 rounded-xl bg-linear-to-r from-blue-500 to-cyan-500 text-white font-semibold inline-flex items-center justify-center gap-2 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-300;
+  }
+  .secondary {
+    @apply px-8 py-4 rounded-xl border border-blue-400 text-blue-400 font-semibold inline-flex items-center justify-center gap-2 hover:bg-blue-400/10 transition-all duration-300;
+  }
+  .panel {
+    @apply bg-linear-to-br from-gray-800/50 to-blue-900/30 backdrop-blur-sm border border-blue-500/20 rounded-2xl transition-all duration-300 hover:border-blue-400/50;
+  }
+  .field {
+    @apply w-full bg-gray-800/50 border border-blue-500/30 rounded-xl px-4 py-3 text-white placeholder-blue-300 focus:border-blue-400 focus:outline-none transition-all mt-2;
+  }
+}
